@@ -1,0 +1,23 @@
+# SwiftPM / Xcode
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# macOS metadata
+.DS_Store
+
+# Environment variables, keys, certificates, and profiles
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Local databases / SwiftData stores
+*.sqlite*
+*.db*
+*.store*
